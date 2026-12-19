@@ -27,20 +27,20 @@ const features: Feature[] = [
   {
     index: '01',
     icon: Dices,
-    title: 'Европейская рулетка',
+    title: 'Игра рулетка',
     text: 'Классические ставки от красного и чёрного до конкретного числа от 0 до 36.',
   },
   {
     index: '02',
     icon: CircleDollarSign,
     title: 'Демо-баланс',
-    text: 'Можно спокойно разобраться в механике бота без реальных денег и лишнего риска.',
+    text: 'Возможность вернуть стартовые 100$, если проиграл всё.',
   },
   {
     index: '03',
     icon: ShieldCheck,
     title: 'Всё в Telegram',
-    text: 'История, статистика, промокоды и быстрые раунды находятся внутри привычного мессенджера.',
+    text: 'История, статистика, промокоды и быстрые раунды находятся внутри Telegram.',
   },
 ];
 
@@ -83,9 +83,9 @@ function App() {
               <a className="secondary-button" href="#features">Узнать больше <ArrowDownRight size={15} /></a>
             </div>
             <div className="hero-meta">
-              <div><strong>0—36</strong><span>европейская рулетка</span></div>
-              <div><strong>24/7</strong><span>доступен в Telegram</span></div>
-              <div><strong>FREE</strong><span>демо-формат</span></div>
+              <div><strong>0—36</strong><span>симулятор рулетки</span></div>
+              <div><strong>24/7</strong><span>всегда работает</span></div>
+              <div><strong>FREE</strong><span>стартовый баланс</span></div>
             </div>
           </div>
 
@@ -98,19 +98,19 @@ function App() {
               <div className="bot-avatar"><Dices size={28} /></div>
               <div className="preview-label">Рулетка в Telegram</div>
               <h2>@roulettegame111_bot</h2>
-              <p>Классическая игра.<br />Минималистичный формат.</p>
-              <div className="preview-tags"><span>RUS</span><span>0—36</span><span>DEMO</span></div>
+              <p>Простой симулятор.<br />Без сложных механик.</p>
+              <div className="preview-tags"><span>created</span><span>by</span><span>kiredddd</span></div>
             </div>
-            <div className="preview-footer"><span><span className="mini-dot" /> Бот готов к запуску</span><ArrowUpRight size={15} /></div>
+            <div className="preview-footer"><span><span className="mini-dot" /> Сейчас работает</span><ArrowUpRight size={15} /></div>
           </div>
         </section>
 
         <section className="intro-section section-shell" id="features">
           <div className="section-heading">
             <div className="eyebrow"><span className="eyebrow-line" /> ВНУТРИ БОТА / 02</div>
-            <h2>Простой вход.<br /><span>Чистый опыт.</span></h2>
+            <h2>Простой вход.<br /><span>Простая игра.</span></h2>
           </div>
-          <p className="section-lead">Без перегруженных экранов и сложных правил. Бот ведёт по шагам, чтобы можно было сразу начать и не отвлекаться от главного.</p>
+          <p className="section-lead">Без сложных правил. Бот ведёт по шагам, чтобы можно было сразу начать.</p>
         </section>
 
         <section className="feature-grid section-shell">
@@ -156,7 +156,7 @@ function App() {
 
       <footer className="site-footer section-shell">
         <div className="footer-brand"><span className="brand-mark"><Bot size={17} /></span><span><strong>Roulette</strong><small>telegram edition</small></span></div>
-        <div className="footer-note"><Sparkles size={14} /> Минималистичный вход в игру</div>
+        <div className="footer-note"><Sparkles size={14} /> created by kiredddd with love <3</div>
         <a className="footer-link" href="https://t.me/roulettegame111_bot" target="_blank" rel="noreferrer"><MessageCircle size={15} /> @roulettegame111_bot <ArrowUpRight size={14} /></a>
       </footer>
     </div>
