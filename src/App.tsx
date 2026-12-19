@@ -155,8 +155,8 @@ function App() {
       </main>
 
       <footer className="site-footer section-shell">
-        <div className="footer-brand"><span className="brand-mark"><Bot size={17} /></span><span><strong>Roulette</strong><small>telegram edition</small></span></div>
-        <div className="footer-note"><Sparkles size={14} /> created by kiredddd with love <3</div>
+        <div className="footer-brand"><span className="brand-mark"><Bot size={17} /></span><span><strong>Рулетка</strong><small>в телеграме</small></span></div>
+        <div className="footer-note"><Sparkles size={14} /> created by kiredddd with love ❤️</div>
         <a className="footer-link" href="https://t.me/roulettegame111_bot" target="_blank" rel="noreferrer"><MessageCircle size={15} /> @roulettegame111_bot <ArrowUpRight size={14} /></a>
       </footer>
     </div>
