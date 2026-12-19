@@ -148,7 +148,7 @@ function App() {
           </div>
           <div className="faq-list">
             <details open><summary>Это сайт с игрой?</summary><p>Нет. Здесь только презентация бота. Все игровые действия происходят внутри Telegram.</p></details>
-            <details><summary>Используются реальные деньги?</summary><p>Нет. Бот создан для демо-формата и знакомства с механикой рулетки.</p></details>
+            <details><summary>Используются реальные деньги?</summary><p>Нет. Бот создан, как игра-симулятор, не используя реальные деньги.</p></details>
             <details><summary>Где открыть бота?</summary><p>Нажми любую кнопку «Открыть бота» на странице — она ведёт прямо в Telegram.</p></details>
           </div>
         </section>
