@@ -55,9 +55,9 @@ function App() {
     <div className="site-shell">
       <div className="grain" />
       <header className="site-header">
-        <a className="brand" href="#about" aria-label="Roulette — начало страницы">
+        <a className="brand" href="#about" aria-label="Рулетка — начало страницы">
           <span className="brand-mark"><Bot size={19} /></span>
-          <span className="brand-copy"><strong>Roulette</strong><small>telegram bot</small></span>
+          <span className="brand-copy"><strong>Рулетка</strong><small>телеграмм бот</small></span>
         </a>
 
         <nav className="nav-island glass-panel" aria-label="Навигация по странице">
